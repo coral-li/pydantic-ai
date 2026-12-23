@@ -101,7 +101,7 @@ dev = [
     "strict-no-cover @ git+https://github.com/pydantic/strict-no-cover.git@7fc59da2c4dff919db2095a0f0e47101b657131d",
     "pytest-xdist>=3.6.1",
     # Needed for PyCharm users
-    "pip>=25.2",
+    "pip>=26.2",
     "genai-prices>=0.0.22",
     "mcp-run-python>=0.0.20",
 ]
